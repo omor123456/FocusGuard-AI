@@ -1,0 +1,7 @@
+{
+  "name": "FocusGuard AI",
+  "description": "An AI-powered study assistant that uses computer vision to track focus and detect distractions like phones.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
